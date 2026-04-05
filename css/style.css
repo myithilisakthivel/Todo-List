@@ -1,0 +1,159 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI';
+  background: #0d0f1a;
+  color: white;
+}
+
+.app {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+}
+
+h4 {
+  color: #888;
+}
+
+h1 {
+  font-size: 48px;
+}
+h1 span {
+  color: #facc15;
+}
+
+.stats {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+.stats div {
+  background: #1a1d2e;
+  padding: 8px 12px;
+  border-radius: 20px;
+}
+
+.input-box {
+  display: flex;
+  margin: 20px 0;
+  border: 1px solid #facc15;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  color: white;
+}
+
+.input-box button {
+  background: #facc15;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.controls input {
+  flex: 1;
+  margin-right: 10px;
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+}
+
+.filters button {
+  margin-left: 5px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 10px;
+  background: #1a1d2e;
+  color: white;
+  cursor: pointer;
+}
+
+.filters .active {
+  background: #facc15;
+  color: black;
+}
+
+ul {
+  padding: 0;
+}
+
+li {
+  list-style: none;
+  background: #1a1d2e;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  transition: 0.3s;
+}
+
+li:hover {
+  transform: scale(1.02);
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.actions button {
+  margin-left: 5px;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.done-btn {
+  background: #22c55e;
+}
+
+.edit-btn {
+  background: #facc15;
+}
+
+.delete-btn {
+  background: #ef4444;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #0d0f1a;
+  text-align: center;
+  padding: 10px;
+  border-top: 1px solid #1a1d2e;
+  color: #aaa;
+  font-size: 14px;
+}
+
+.footer p {
+  margin: 0;
+}
+
+body {
+  padding-bottom: 50px;
+}
+
+.footer {
+  color: #888;
+}
+
+.footer p span {
+  color: #facc15;
+}
